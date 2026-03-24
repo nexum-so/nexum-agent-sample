@@ -1,0 +1,26 @@
+{
+  "name": "nexum-agent-sample",
+  "version": "1.0.0",
+  "description": "Sample AI agent built with @nexum-so/sdk",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "npx ts-node src/index.ts",
+    "register": "npx ts-node src/index.ts --register",
+    "start": "node dist/index.js",
+    "build": "npx tsc"
+  },
+  "dependencies": {
+    "@nexum-so/sdk": "^0.1.2",
+    "@coral-xyz/anchor": "^0.32.0",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0",
+    "express": "^4.18.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0",
+    "ts-node": "^10.9.0"
+  }
+}
